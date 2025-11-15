@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app with javaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="serch-box">
+                <input type="text" placeholder="Enter your Location" class="input-box" id="input-box">
+
+                <button class="fa-solid fa-magnifying-glass" id="serchBtn"></button>
+            </div>
+        </div>
+
+        <div class="loction-not-found">
+            <h1>Sorry, Location Not found!!!</h1>
+            <img src="/weather app/assets/404.png" alt="">
+        </div>
+
+
+        <div class="weather-body" id="weather_body">
+            <img id="weather-img" src="/weather app/assets/cloud.png" alt="">
+            <div class="weather-box">
+                <p id="temp" class="temperature"> 0 <sup>°C</sup></p>
+                <p id="descrt" class="descripation">Light Rain</p>
+            </div>
+            <div class="weather-detalis">
+                <div>
+                    <i class="fa-solid fa-droplet"></i>
+                    <div class="text" class="humidity">
+                        <span id="huminty">45%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="text">
+                        <span id="wind-speed">12km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/ff98624051.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
